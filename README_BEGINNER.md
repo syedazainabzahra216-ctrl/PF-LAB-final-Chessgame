@@ -1,4 +1,4 @@
-# Chesscraft – Beginner-Friendly Version
+# Chesscraft – 
 
 This folder contains the complete source files for the Chesscraft Qt chess game.
 
