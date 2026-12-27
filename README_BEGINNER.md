@@ -32,10 +32,4 @@ The computer opponent now chooses a random move from the list of legal moves. Th
 ## Build note
 Use a Qt Widgets project in Qt Creator. Add all five source/header files to the project, ensure the Qt Widgets module is enabled, then build and run.
 
-## Viva preparation
-Be ready to explain:
-1. How the 8×8 board is stored in a two-dimensional character array.
-2. Why uppercase letters represent White and lowercase letters represent Black.
-3. How each piece's movement is checked.
-4. Why a temporary copy of the board is tested before accepting a legal move.
-5. How the computer chooses one move from the legal-move list.
+
